@@ -1,0 +1,35 @@
+train: ../dataset_clean/images/train
+val: ../dataset_clean/images/val
+# later when you add test set:
+# test: ../dataset_clean/images/test
+
+nc: 26
+
+names: [
+  'Allen Bolt',
+  'Blind-Pop Rivet',
+  'Cap Nut',
+  'Coupling Nut',
+  'Drywall Anchor',
+  'Dyna Bolt',
+  'Eye Bolt',
+  'Flange Bolt',
+  'Flange Nut',
+  'Flat Washer',
+  'Hanger Bolt',
+  'Hex Bolt',
+  'Hex Head Anchor',
+  'Hex Nut',
+  'Lag Screw Bolt',
+  'Lock Nut',
+  'Lock Washers-Split Washer',
+  'Mechanical Expansion Anchor',
+  'Nails',
+  'Screw Hook',
+  'Snap-Head Rivet',
+  'Square Nut',
+  'Stud Bolt',
+  'Threaded Rivet',
+  'U Bolt',
+  'Wing Nut'
+]
